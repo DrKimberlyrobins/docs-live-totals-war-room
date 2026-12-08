@@ -1,131 +1,137 @@
 League,Matchup,Tip (UTC),Status,Period,Clock,Away,Home,Total,Projected total,P10,P90,Runs,Kalshi matches,Score captured (UTC),Collector snapshot (UTC),Game ID
-NCAA men,Christendom Crusaders at VMI Keydets,2026-12-07T23:00Z,1:51 - 1st Half,1,1:51 left,30,45,75,160.42,143,178,10000,0,2026-12-07T23:45:26.408212+00:00,2026-12-07T23:45:26.724002+00:00,401926204
-NCAA men,York (NY) Cardinals at Army Black Knights,2026-12-07T23:00Z,2:36 - 1st Half,1,2:36 left,14,45,59,133.88,118,151,10000,0,2026-12-07T23:45:26.505900+00:00,2026-12-07T23:45:26.724002+00:00,401912235
-NBA,Miami Heat at Indiana Pacers,2026-12-08T00:00Z,"Mon, December 7th at 7:00 PM EST",,,,,,,,,,441,2026-12-07T23:45:20.148845+00:00,2026-12-07T23:45:26.724002+00:00,401937103
-NCAA men,Indiana Hoosiers at Iowa Hawkeyes,2026-12-08T00:00Z,"Mon, December 7th at 7:00 PM EST",,,,,,,,,,64,2026-12-07T23:45:20.216457+00:00,2026-12-07T23:45:26.724002+00:00,401921882
-NCAA men,Pennsylvania Quakers at Lafayette Leopards,2026-12-08T00:00Z,"Mon, December 7th at 7:00 PM EST",,,,,,,,,,31,2026-12-07T23:45:20.216457+00:00,2026-12-07T23:45:26.724002+00:00,401921188
-NCAA men,East Texas A&M Lions at Lamar Cardinals,2026-12-08T00:00Z,"Mon, December 7th at 7:00 PM EST",,,,,,,,,,15,2026-12-07T23:45:20.216457+00:00,2026-12-07T23:45:26.724002+00:00,401920986
-NCAA men,NJIT Highlanders at Seton Hall Pirates,2026-12-08T00:00Z,"Mon, December 7th at 7:00 PM EST",,,,,,,,,,16,2026-12-07T23:45:20.216457+00:00,2026-12-07T23:45:26.724002+00:00,401920871
-NCAA men,Houston Christian Huskies at SE Louisiana Lions,2026-12-08T00:00Z,"Mon, December 7th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.216457+00:00,2026-12-07T23:45:26.724002+00:00,401920821
-NCAA men,North Carolina Central Eagles at VCU Rams,2026-12-08T00:00Z,"Mon, December 7th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.216457+00:00,2026-12-07T23:45:26.724002+00:00,401920204
-NCAA men,Mercyhurst Lakers at Coppin State Eagles,2026-12-08T00:00Z,"Mon, December 7th at 7:00 PM EST",,,,,,,,,,22,2026-12-07T23:45:20.216457+00:00,2026-12-07T23:45:26.724002+00:00,401919832
-NCAA men,Warren Wilson Owls at Charleston Southern Buccaneers,2026-12-08T00:00Z,"Mon, December 7th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.216457+00:00,2026-12-07T23:45:26.724002+00:00,401911384
-NCAA men,Fairleigh Dickinson Knights at Fordham Rams,2026-12-08T00:00Z,"Mon, December 7th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.216457+00:00,2026-12-07T23:45:26.724002+00:00,401911205
-NCAA men,Alabama A&M Bulldogs at Mississippi State Bulldogs,2026-12-08T00:00Z,"Mon, December 7th at 7:00 PM EST",,,,,,,,,,14,2026-12-07T23:45:20.216457+00:00,2026-12-07T23:45:26.724002+00:00,401906796
-NBA,Charlotte Hornets at Toronto Raptors,2026-12-08T00:30Z,"Mon, December 7th at 7:30 PM EST",,,,,,,,,,441,2026-12-07T23:45:20.148845+00:00,2026-12-07T23:45:26.724002+00:00,401937104
-NCAA men,Welch Flames at Tennessee Tech Golden Eagles,2026-12-08T00:30Z,"Mon, December 7th at 7:30 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.216457+00:00,2026-12-07T23:45:26.724002+00:00,401926220
-NCAA men,Texas A&M-Corpus Christi Islanders at LSU New Orleans Privateers,2026-12-08T00:30Z,"Mon, December 7th at 7:30 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.216457+00:00,2026-12-07T23:45:26.724002+00:00,401925052
-NCAA men,Incarnate Word Cardinals at McNeese Cowboys,2026-12-08T00:30Z,"Mon, December 7th at 7:30 PM EST",,,,,,,,,,15,2026-12-07T23:45:20.216457+00:00,2026-12-07T23:45:26.724002+00:00,401924994
-NCAA men,Florida Gulf Coast Eagles at Loyola Marymount Lions,2026-12-08T00:30Z,"Mon, December 7th at 7:30 PM EST",,,,,,,,,,14,2026-12-07T23:45:20.216457+00:00,2026-12-07T23:45:26.724002+00:00,401917562
-NBA,Brooklyn Nets at Chicago Bulls,2026-12-08T01:00Z,"Mon, December 7th at 8:00 PM EST",,,,,,,,,,441,2026-12-07T23:45:20.148845+00:00,2026-12-07T23:45:26.724002+00:00,401937105
-NBA,Golden State Warriors at New Orleans Pelicans,2026-12-08T01:00Z,"Mon, December 7th at 8:00 PM EST",,,,,,,,,,441,2026-12-07T23:45:20.148845+00:00,2026-12-07T23:45:26.724002+00:00,401937106
-NCAA men,William & Mary Tribe at Ole Miss Rebels,2026-12-08T01:00Z,"Mon, December 7th at 8:00 PM EST",,,,,,,,,,32,2026-12-07T23:45:20.216457+00:00,2026-12-07T23:45:26.724002+00:00,401918458
-NCAA men,West Coast Baptist Eagles at Montana State Bobcats,2026-12-08T02:00Z,"Mon, December 7th at 9:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.216457+00:00,2026-12-07T23:45:26.724002+00:00,401925882
-NCAA men,Alabama State Hornets at Oklahoma Sooners,2026-12-08T02:00Z,"Mon, December 7th at 9:00 PM EST",,,,,,,,,,16,2026-12-07T23:45:20.216457+00:00,2026-12-07T23:45:26.724002+00:00,401906810
-NCAA men,Bucknell Bison at UMBC Retrievers,2026-12-08T23:00Z,"Tue, December 8th at 6:00 PM EST",,,,,,,,,,13,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401921090
-NCAA men,Alabama Crimson Tide at Houston Cougars,2026-12-08T23:30Z,"Tue, December 8th at 6:30 PM EST",,,,,,,,,,21,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401906764
-NCAA men,Wagner Seahawks at St. John's Red Storm,2026-12-08T23:30Z,"Tue, December 8th at 6:30 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401920684
-NCAA men,SUNY Canton Roos at Stony Brook Seawolves,2026-12-08T23:30Z,"Tue, December 8th at 6:30 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401926836
-NCAA men,Bob Jones Bruins at Winthrop Eagles,2026-12-08T23:30Z,"Tue, December 8th at 6:30 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401925713
-NCAA men,Denver Pioneers at Kansas City Roos,2026-12-08T23:30Z,"Tue, December 8th at 6:30 PM EST",,,,,,,,,,13,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401921012
-NBA,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,419,2026-12-07T23:45:20.137726+00:00,2026-12-07T23:45:26.724002+00:00,401937079
-NCAA men,Illinois Fighting Illini at Minnesota Golden Gophers,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,19,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401921883
-NCAA men,Bethune-Cookman Wildcats at Virginia Cavaliers,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401920431
-NCAA men,Mississippi Valley State Delta Devils at UConn Huskies,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401920688
-NCAA men,St. Ambrose Fighting Bees at Western Illinois Leathernecks,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401929050
-NCAA men,Mission Patriots at Lindenwood Lions,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401929042
-NCAA men,Defiance Yellow Jackets at Northern Kentucky Norse,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401928813
-NCAA men,Evansville Purple Aces at Ball State Cardinals,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401927371
-NCAA men,Presbyterian Blue Hose at East Tennessee State Buccaneers,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401926108
-NCAA men,La Salle Explorers at Monmouth Hawks,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,13,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401925815
-NCAA men,Bryant & Stratton-Albany Bobcats at Princeton Tigers,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401924739
-NCAA men,Hofstra Pride at Columbia Lions,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,13,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401924707
-NCAA men,UAlbany Great Danes at Cornell Big Red,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401923318
-NCAA men,Johnson & Wales Griffins at Holy Cross Crusaders,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401921289
-NCAA men,Loyola Maryland Greyhounds at Manhattan Jaspers,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401921269
-NCAA men,Point Skyhawks at Chattanooga Mocs,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401920980
-NCAA men,Boston University Terriers at Saint Joseph's Hawks,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401920198
-NCAA men,Morgan State Bears at George Mason Patriots,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401920079
-NCAA men,Long Island University Sharks at Notre Dame Fighting Irish,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401919812
-NCAA men,Belmont Bruins at UAB Blazers,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401919024
-NCAA men,Hampton Pirates at Wake Forest Demon Deacons,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,13,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401909733
-NCAA men,Colgate Raiders at Syracuse Orange,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401909721
-NCAA men,Fairfield Stags at Providence Friars,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,13,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401909539
-NCAA men,Omaha Mavericks at Texas Tech Red Raiders,2026-12-09T00:30Z,"Tue, December 8th at 7:30 PM EST",,,,,,,,,,14,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401921135
-NCAA men,Bryant Bulldogs at Kentucky Wildcats,2026-12-09T00:30Z,"Tue, December 8th at 7:30 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401921806
-NCAA men,Binghamton Bearcats at Delaware State Hornets,2026-12-09T00:30Z,"Tue, December 8th at 7:30 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401911283
-NCAA men,Jackson State Tigers at Texas Longhorns,2026-12-09T01:00Z,"Tue, December 8th at 8:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401906871
-NCAA men,Nebraska Cornhuskers at Penn State Nittany Lions,2026-12-09T01:00Z,"Tue, December 8th at 8:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401921884
-NCAA men,UNT Dallas Trailblazers at Tarleton State Texans,2026-12-09T01:00Z,"Tue, December 8th at 8:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401929369
-NCAA men,Saint Xavier Cougars at Valparaiso Beacons,2026-12-09T01:00Z,"Tue, December 8th at 8:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401929000
-NCAA men,Green Bay Phoenix at Bradley Braves,2026-12-09T01:00Z,"Tue, December 8th at 8:00 PM EST",,,,,,,,,,14,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401927359
-NCAA men,Milwaukee Panthers at South Dakota State Jackrabbits,2026-12-09T01:00Z,"Tue, December 8th at 8:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401926870
-NCAA men,UT Rio Grande Valley Vaqueros at Texas State Bobcats,2026-12-09T01:00Z,"Tue, December 8th at 8:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401925110
-NCAA men,Alabama State Hornets at TCU Horned Frogs,2026-12-09T01:00Z,"Tue, December 8th at 8:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401919052
-NCAA men,UTSA Roadrunners at SMU Mustangs,2026-12-09T01:00Z,"Tue, December 8th at 8:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401918974
-NCAA men,Georgia Bulldogs at Duke Blue Devils,2026-12-09T02:00Z,"Tue, December 8th at 9:00 PM EST",,,,,,,,,,19,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401906786
-NCAA men,Oakland Golden Grizzlies at Arkansas Razorbacks,2026-12-09T02:00Z,"Tue, December 8th at 9:00 PM EST",,,,,,,,,,13,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401928815
-NCAA men,North Dakota State Bison at Idaho Vandals,2026-12-09T02:00Z,"Tue, December 8th at 9:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401922265
-NCAA men,Queens University Royals at Colorado State Rams,2026-12-09T02:00Z,"Tue, December 8th at 9:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401922234
-NCAA men,South Dakota Coyotes at Montana Grizzlies,2026-12-09T02:00Z,"Tue, December 8th at 9:00 PM EST",,,,,,,,,,14,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401922034
-NCAA men,Purdue Boilermakers at Wisconsin Badgers,2026-12-09T02:00Z,"Tue, December 8th at 9:00 PM EST",,,,,,,,,,19,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401921885
-NCAA men,Northwest University Eagles at Eastern Washington Eagles,2026-12-09T02:00Z,"Tue, December 8th at 9:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401920723
-NCAA men,Northwestern State Demons at Grand Canyon Lopes,2026-12-09T02:00Z,"Tue, December 8th at 9:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401911351
-NCAA men,IU Indianapolis Jaguars at Kansas State Wildcats,2026-12-09T02:00Z,"Tue, December 8th at 9:00 PM EST",,,,,,,,,,13,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401909802
-NCAA men,Maine Black Bears at DePaul Blue Demons,2026-12-09T02:00Z,"Tue, December 8th at 9:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401909509
-NBA,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,"Tue, December 8th at 9:30 PM EST",,,,,,,,,,419,2026-12-07T23:45:20.137726+00:00,2026-12-07T23:45:26.724002+00:00,401937080
-NCAA men,USC Trojans at San Diego Toreros,2026-12-09T02:30Z,"Tue, December 8th at 9:30 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401917563
-NCAA men,Grace (CA) Talons at San Francisco Dons,2026-12-09T03:00Z,"Tue, December 8th at 10:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401929457
-NCAA men,Southern Utah Thunderbirds at Washington Huskies,2026-12-09T03:00Z,"Tue, December 8th at 10:00 PM EST",,,,,,,,,,14,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401925924
-NCAA men,Evergreen State Geoducks at Portland State Vikings,2026-12-09T03:00Z,"Tue, December 8th at 10:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401925918
-NCAA men,Mercer Bears at Arizona State Sun Devils,2026-12-09T03:00Z,"Tue, December 8th at 10:00 PM EST",,,,,,,,,,14,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401921736
-NCAA men,Long Beach State Beach at San José State Spartans,2026-12-09T03:00Z,"Tue, December 8th at 10:00 PM EST",,,,,,,,,,0,2026-12-07T23:45:20.207383+00:00,2026-12-07T23:45:26.724002+00:00,401911475
-NCAA men,Vermont Catamounts at Florida Gators,2026-12-06T17:00Z,Final,2,0:00 left,47,87,134,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401906776
-NCAA men,Maryland Terrapins at Ohio State Buckeyes,2026-12-06T17:00Z,Final,2,0:00 left,66,65,131,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401921881
-NCAA men,UT Martin Skyhawks at South Carolina Gamecocks,2026-12-06T17:00Z,Final,2,0:00 left,57,64,121,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401921822
-NCAA men,Fairfield Stags at Merrimack Warriors,2026-12-06T18:00Z,Final,2,0:00 left,60,67,127,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401924766
-NCAA men,Southern Indiana Screaming Eagles at Indiana State Sycamores,2026-12-06T18:00Z,Final,2,0:00 left,65,64,129,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401923396
-NCAA men,Marist Red Foxes at Iona Gaels,2026-12-06T18:00Z,Final,2,0:00 left,55,57,112,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401921194
-NCAA men,Princeton Tigers at Northeastern Huskies,2026-12-06T18:00Z,Final,2,0:00 left,72,77,149,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401920749
-NCAA men,Mount St. Mary's Mountaineers at Canisius Golden Griffins,2026-12-06T18:00Z,Final,2,0:00 left,68,65,133,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401920282
-NCAA men,Le Moyne Dolphins at Clemson Tigers,2026-12-06T18:00Z,Final,2,0:00 left,40,64,104,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401918078
-NCAA men,American University Eagles at UCF Knights,2026-12-06T18:00Z,Final,2,0:00 left,58,86,144,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401912217
-NCAA men,Wake Forest Demon Deacons at Massachusetts Minutemen,2026-12-06T18:00Z,Final,2,0:00 left,88,59,147,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401909732
-NCAA men,North Alabama Lions at Charlotte 49ers,2026-12-06T19:00Z,Final,2,0:00 left,78,89,167,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401925823
-NCAA men,Davidson Wildcats at Charleston Cougars,2026-12-06T19:00Z,Final,2,0:00 left,98,79,177,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401925776
-NCAA men,Sacred Heart Pioneers at Saint Peter's Peacocks,2026-12-06T19:00Z,Final,2,0:00 left,64,79,143,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401924878
-NCAA men,Siena Saints at Quinnipiac Bobcats,2026-12-06T19:00Z,Final,2,0:00 left,99,78,177,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401924860
-NCAA men,Rider Broncs at Niagara Purple Eagles,2026-12-06T19:00Z,Final/OT,3,0:00 left,75,80,155,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401924846
-NCAA men,Alice Lloyd Eagles at UNC Asheville Bulldogs,2026-12-06T19:00Z,Final,2,0:00 left,59,109,168,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401922294
-NCAA men,North Carolina Wesleyan Battling Bishops at Elon Phoenix,2026-12-06T19:00Z,Final,2,0:00 left,68,102,170,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401921144
-NCAA men,William Peace Pacers at High Point Panthers,2026-12-06T19:00Z,Final,2,0:00 left,61,127,188,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401920417
-NCAA men,Maine Maritime Mariners at Dartmouth Big Green,2026-12-06T19:00Z,Final,2,0:00 left,61,98,159,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401920240
-NCAA men,Louisiana Ragin' Cajuns at Tulane Green Wave,2026-12-06T19:00Z,Final,2,0:00 left,78,73,151,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401919009
-NCAA men,Navy Midshipmen at Air Force Falcons,2026-12-06T19:00Z,Final,2,0:00 left,74,88,162,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401911340
-NCAA men,Southeast Missouri State Redhawks at Saint Louis Billikens,2026-12-06T19:00Z,Final,2,0:00 left,73,98,171,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401911257
-NCAA men,Little Rock Trojans at Arkansas State Red Wolves,2026-12-06T20:00Z,Final,2,0:00 left,77,88,165,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401929382
-NCAA men,Calumet St. Joseph Crimson Wave at UIC Flames,2026-12-06T20:00Z,Final,2,0:00 left,47,131,178,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401928860
-NCAA men,Butler Bulldogs at North Carolina Tar Heels,2026-12-06T20:00Z,Final,2,0:00 left,80,84,164,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401902284
-NBA,Phoenix Suns at Houston Rockets,2026-12-06T20:30Z,Final,4,12:00 left,110,121,231,,,,,0,2026-12-07T23:45:20.151613+00:00,2026-12-07T23:45:26.724002+00:00,401937096
-NCAA men,Brown Bears at Central Connecticut Blue Devils,2026-12-06T20:30Z,Final,2,0:00 left,65,76,141,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401911315
-NCAA men,North Dakota State Bison at Washington State Cougars,2026-12-06T21:00Z,Final,2,0:00 left,95,86,181,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401929364
-NCAA men,Louisiana Tech Bulldogs at Jacksonville State Gamecocks,2026-12-06T21:00Z,Final,2,0:00 left,74,55,129,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401926785
-NCAA men,Mississippi Valley State Delta Devils at North Texas Mean Green,2026-12-06T21:00Z,Final,2,0:00 left,60,67,127,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401925833
-NCAA men,Longwood Lancers at James Madison Dukes,2026-12-06T21:00Z,Final,2,0:00 left,81,79,160,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401922050
-NCAA men,Arkansas-Pine Bluff Golden Lions at Texas A&M Aggies,2026-12-06T21:00Z,Final,2,0:00 left,42,120,162,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401920812
-NCAA men,Eastern Kentucky Colonels at Auburn Tigers,2026-12-06T21:00Z,Final,2,4:05 left,60,95,155,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401920800
-NCAA men,Murray State Racers at Georgia Tech Yellow Jackets,2026-12-06T21:00Z,Final,2,0:00 left,88,77,165,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401920311
-NCAA men,Pacific Tigers at Stanford Cardinal,2026-12-06T21:00Z,Final,2,0:00 left,49,62,111,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401917561
-NBA,Milwaukee Bucks at Utah Jazz,2026-12-06T22:00Z,Final,4,12:00 left,109,136,245,,,,,0,2026-12-07T23:45:20.151613+00:00,2026-12-07T23:45:26.724002+00:00,401937097
-NCAA men,Kansas Jayhawks at Missouri Tigers,2026-12-06T22:00Z,Final,2,0:00 left,97,64,161,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401909791
-NCAA men,Medgar Evers Cougars at New Haven Chargers,2026-12-06T22:00Z,Final,2,0:00 left,45,88,133,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401929037
-NBA,Orlando Magic at Cleveland Cavaliers,2026-12-06T23:00Z,Final,4,12:00 left,118,105,223,,,,,0,2026-12-07T23:45:20.151613+00:00,2026-12-07T23:45:26.724002+00:00,401937098
-NBA,Washington Wizards at New York Knicks,2026-12-06T23:00Z,Final,4,12:00 left,115,112,227,,,,,0,2026-12-07T23:45:20.151613+00:00,2026-12-07T23:45:26.724002+00:00,401937099
-NCAA men,Life University Running Eagles at West Georgia Wolves,2026-12-06T23:00Z,Final,2,0:00 left,56,92,148,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401917907
-NBA,LA Clippers at Minnesota Timberwolves,2026-12-07T00:00Z,Final,4,12:00 left,104,105,209,,,,,0,2026-12-07T23:45:20.151613+00:00,2026-12-07T23:45:26.724002+00:00,401937100
-NBA,Los Angeles Lakers at Oklahoma City Thunder,2026-12-07T00:00Z,Final,4,0.0 left,117,113,230,,,,,0,2026-12-07T23:45:20.151613+00:00,2026-12-07T23:45:26.724002+00:00,401937101
-NCAA men,NC State Wolfpack at Tennessee Volunteers,2026-12-07T00:00Z,Final,2,0:00 left,79,78,157,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401906855
-NCAA men,Tulsa Golden Hurricane at Missouri State Bears,2026-12-07T00:00Z,Final,2,0:00 left,75,50,125,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401925868
-NCAA men,Vanderbilt Commodores at California Golden Bears,2026-12-07T01:00Z,Final,2,0:00 left,87,70,157,,,,,0,2026-12-07T23:45:20.124441+00:00,2026-12-07T23:45:26.724002+00:00,401918059
-NBA,Sacramento Kings at Denver Nuggets,2026-12-07T02:00Z,Final,4,12:00 left,102,115,217,,,,,0,2026-12-07T23:45:20.151613+00:00,2026-12-07T23:45:26.724002+00:00,401937102
-NCAA men,Southern Virginia Knights at Western Carolina Catamounts,2026-12-07T16:00Z,Final,2,0:00 left,45,87,132,,,,,0,2026-12-07T23:45:20.216457+00:00,2026-12-07T23:45:26.724002+00:00,401926209
+NCAA men,Bucknell Bison at UMBC Retrievers,2026-12-08T23:00Z,"Tue, December 8th at 6:00 PM EST",,,,,,,,,,15,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401921090
+NCAA men,Alabama Crimson Tide at Houston Cougars,2026-12-08T23:30Z,"Tue, December 8th at 6:30 PM EST",,,,,,,,,,65,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401906764
+NCAA men,Wagner Seahawks at St. John's Red Storm,2026-12-08T23:30Z,"Tue, December 8th at 6:30 PM EST",,,,,,,,,,14,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401920684
+NCAA men,SUNY Canton Roos at Stony Brook Seawolves,2026-12-08T23:30Z,"Tue, December 8th at 6:30 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401926836
+NCAA men,Bob Jones Bruins at Winthrop Eagles,2026-12-08T23:30Z,"Tue, December 8th at 6:30 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401925713
+NCAA men,Denver Pioneers at Kansas City Roos,2026-12-08T23:30Z,"Tue, December 8th at 6:30 PM EST",,,,,,,,,,14,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401921012
+NBA,Boston Celtics at Atlanta Hawks,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,441,2026-12-08T08:41:42.588436+00:00,2026-12-08T08:41:49.020870+00:00,401937079
+NCAA men,Illinois Fighting Illini at Minnesota Golden Gophers,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,33,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401921883
+NCAA men,Bethune-Cookman Wildcats at Virginia Cavaliers,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,14,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401920431
+NCAA men,Mississippi Valley State Delta Devils at UConn Huskies,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401920688
+NCAA men,St. Ambrose Fighting Bees at Western Illinois Leathernecks,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401929050
+NCAA men,Mission Patriots at Lindenwood Lions,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401929042
+NCAA men,Defiance Yellow Jackets at Northern Kentucky Norse,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401928813
+NCAA men,Evansville Purple Aces at Ball State Cardinals,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401927371
+NCAA men,Presbyterian Blue Hose at East Tennessee State Buccaneers,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401926108
+NCAA men,La Salle Explorers at Monmouth Hawks,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,14,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401925815
+NCAA men,Bryant & Stratton-Albany Bobcats at Princeton Tigers,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401924739
+NCAA men,Hofstra Pride at Columbia Lions,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,14,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401924707
+NCAA men,UAlbany Great Danes at Cornell Big Red,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401923318
+NCAA men,Johnson & Wales Griffins at Holy Cross Crusaders,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401921289
+NCAA men,Loyola Maryland Greyhounds at Manhattan Jaspers,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,14,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401921269
+NCAA men,Point Skyhawks at Chattanooga Mocs,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401920980
+NCAA men,Boston University Terriers at Saint Joseph's Hawks,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,14,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401920198
+NCAA men,Morgan State Bears at George Mason Patriots,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,15,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401920079
+NCAA men,Long Island University Sharks at Notre Dame Fighting Irish,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401919812
+NCAA men,Belmont Bruins at UAB Blazers,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401919024
+NCAA men,Hampton Pirates at Wake Forest Demon Deacons,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,14,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401909733
+NCAA men,Colgate Raiders at Syracuse Orange,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,15,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401909721
+NCAA men,Fairfield Stags at Providence Friars,2026-12-09T00:00Z,"Tue, December 8th at 7:00 PM EST",,,,,,,,,,13,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401909539
+NCAA men,Omaha Mavericks at Texas Tech Red Raiders,2026-12-09T00:30Z,"Tue, December 8th at 7:30 PM EST",,,,,,,,,,14,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401921135
+NCAA men,Bryant Bulldogs at Kentucky Wildcats,2026-12-09T00:30Z,"Tue, December 8th at 7:30 PM EST",,,,,,,,,,15,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401921806
+NCAA men,Binghamton Bearcats at Delaware State Hornets,2026-12-09T00:30Z,"Tue, December 8th at 7:30 PM EST",,,,,,,,,,18,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401911283
+NCAA men,Jackson State Tigers at Texas Longhorns,2026-12-09T01:00Z,"Tue, December 8th at 8:00 PM EST",,,,,,,,,,15,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401906871
+NCAA men,Nebraska Cornhuskers at Penn State Nittany Lions,2026-12-09T01:00Z,"Tue, December 8th at 8:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401921884
+NCAA men,UNT Dallas Trailblazers at Tarleton State Texans,2026-12-09T01:00Z,"Tue, December 8th at 8:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401929369
+NCAA men,Saint Xavier Cougars at Valparaiso Beacons,2026-12-09T01:00Z,"Tue, December 8th at 8:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401929000
+NCAA men,Green Bay Phoenix at Bradley Braves,2026-12-09T01:00Z,"Tue, December 8th at 8:00 PM EST",,,,,,,,,,14,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401927359
+NCAA men,Milwaukee Panthers at South Dakota State Jackrabbits,2026-12-09T01:00Z,"Tue, December 8th at 8:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401926870
+NCAA men,UT Rio Grande Valley Vaqueros at Texas State Bobcats,2026-12-09T01:00Z,"Tue, December 8th at 8:00 PM EST",,,,,,,,,,16,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401925110
+NCAA men,Alabama State Hornets at TCU Horned Frogs,2026-12-09T01:00Z,"Tue, December 8th at 8:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401919052
+NCAA men,UTSA Roadrunners at SMU Mustangs,2026-12-09T01:00Z,"Tue, December 8th at 8:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401918974
+NCAA men,Georgia Bulldogs at Duke Blue Devils,2026-12-09T02:00Z,"Tue, December 8th at 9:00 PM EST",,,,,,,,,,34,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401906786
+NCAA men,Oakland Golden Grizzlies at Arkansas Razorbacks,2026-12-09T02:00Z,"Tue, December 8th at 9:00 PM EST",,,,,,,,,,13,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401928815
+NCAA men,North Dakota State Bison at Idaho Vandals,2026-12-09T02:00Z,"Tue, December 8th at 9:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401922265
+NCAA men,Queens University Royals at Colorado State Rams,2026-12-09T02:00Z,"Tue, December 8th at 9:00 PM EST",,,,,,,,,,18,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401922234
+NCAA men,South Dakota Coyotes at Montana Grizzlies,2026-12-09T02:00Z,"Tue, December 8th at 9:00 PM EST",,,,,,,,,,14,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401922034
+NCAA men,Purdue Boilermakers at Wisconsin Badgers,2026-12-09T02:00Z,"Tue, December 8th at 9:00 PM EST",,,,,,,,,,62,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401921885
+NCAA men,Northwest University Eagles at Eastern Washington Eagles,2026-12-09T02:00Z,"Tue, December 8th at 9:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401920723
+NCAA men,Northwestern State Demons at Grand Canyon Lopes,2026-12-09T02:00Z,"Tue, December 8th at 9:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401911351
+NCAA men,IU Indianapolis Jaguars at Kansas State Wildcats,2026-12-09T02:00Z,"Tue, December 8th at 9:00 PM EST",,,,,,,,,,14,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401909802
+NCAA men,Maine Black Bears at DePaul Blue Demons,2026-12-09T02:00Z,"Tue, December 8th at 9:00 PM EST",,,,,,,,,,18,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401909509
+NBA,San Antonio Spurs at Memphis Grizzlies,2026-12-09T02:30Z,"Tue, December 8th at 9:30 PM EST",,,,,,,,,,441,2026-12-08T08:41:42.588436+00:00,2026-12-08T08:41:49.020870+00:00,401937080
+NCAA men,USC Trojans at San Diego Toreros,2026-12-09T02:30Z,"Tue, December 8th at 9:30 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401917563
+NCAA men,Grace (CA) Talons at San Francisco Dons,2026-12-09T03:00Z,"Tue, December 8th at 10:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401929457
+NCAA men,Southern Utah Thunderbirds at Washington Huskies,2026-12-09T03:00Z,"Tue, December 8th at 10:00 PM EST",,,,,,,,,,14,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401925924
+NCAA men,Evergreen State Geoducks at Portland State Vikings,2026-12-09T03:00Z,"Tue, December 8th at 10:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401925918
+NCAA men,Mercer Bears at Arizona State Sun Devils,2026-12-09T03:00Z,"Tue, December 8th at 10:00 PM EST",,,,,,,,,,15,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401921736
+NCAA men,Long Beach State Beach at San José State Spartans,2026-12-09T03:00Z,"Tue, December 8th at 10:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.620241+00:00,2026-12-08T08:41:49.020870+00:00,401911475
+NCAA men,UMass Lowell River Hawks at Sacred Heart Pioneers,2026-12-09T16:00Z,"Wed, December 9th at 11:00 AM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401923326
+NCAA men,Washington State Cougars at Weber State Wildcats,2026-12-09T19:00Z,"Wed, December 9th at 2:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401925951
+NCAA men,Sam Houston Bearkats at Denver Pioneers,2026-12-09T21:00Z,"Wed, December 9th at 4:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401926230
+NCAA men,Dillard Blue Devils at Tulane Green Wave,2026-12-09T22:00Z,"Wed, December 9th at 5:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401919010
+NCAA men,West Virginia Mountaineers at Pittsburgh Panthers,2026-12-09T23:00Z,"Wed, December 9th at 6:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401909712
+NCAA men,Georgia Southern Eagles at Wofford Terriers,2026-12-09T23:00Z,"Wed, December 9th at 6:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401921034
+NCAA men,Wheaton (MA) WHEATON (MA) at Brown Bears,2026-12-09T23:00Z,"Wed, December 9th at 6:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401911316
+NCAA men,Cheyney (PA) Wolves at Temple Owls,2026-12-09T23:30Z,"Wed, December 9th at 6:30 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401925859
+NCAA men,Michigan Wolverines at Rutgers Scarlet Knights,2026-12-09T23:30Z,"Wed, December 9th at 6:30 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401921887
+NCAA men,Eastern Illinois Panthers at Kansas City Roos,2026-12-09T23:30Z,"Wed, December 9th at 6:30 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401921013
+NCAA men,Rider Broncs at Georgetown Hoyas,2026-12-09T23:30Z,"Wed, December 9th at 6:30 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401909519
+NCAA men,Bryant & Stratton-Syracuse Bobcats at Cornell Big Red,2026-12-10T00:00Z,"Wed, December 9th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401937694
+NCAA men,Voorhees Tigers at Charleston Cougars,2026-12-10T00:00Z,"Wed, December 9th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401931656
+NCAA men,Cornerstone CORNERSTNE at Wright State Raiders,2026-12-10T00:00Z,"Wed, December 9th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401928832
+NCAA men,Kennesaw State Owls at Georgia State Panthers,2026-12-10T00:00Z,"Wed, December 9th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401926790
+NCAA men,North Dakota Fighting Hawks at SIU Edwardsville Cougars,2026-12-10T00:00Z,"Wed, December 9th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401926148
+NCAA men,Apprentice School Builders at Norfolk State Spartans,2026-12-10T00:00Z,"Wed, December 9th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401925900
+NCAA men,Rhode Island College Anchormen at Yale Bulldogs,2026-12-10T00:00Z,"Wed, December 9th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401924746
+NCAA men,Barry Buccaneers at Florida Atlantic Owls,2026-12-10T00:00Z,"Wed, December 9th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401923265
+NCAA men,James Madison Dukes at North Carolina A&T Aggies,2026-12-10T00:00Z,"Wed, December 9th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401921161
+NCAA men,NJIT Highlanders at New Haven Chargers,2026-12-10T00:00Z,"Wed, December 9th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401920872
+NCAA men,The Citadel Bulldogs at Georgia Tech Yellow Jackets,2026-12-10T00:00Z,"Wed, December 9th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401920312
+NCAA men,Jacksonville Dolphins at South Florida Bulls,2026-12-10T00:00Z,"Wed, December 9th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401918998
+NCAA men,Coastal Carolina Chanticleers at East Carolina Pirates,2026-12-10T00:00Z,"Wed, December 9th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401918982
+NCAA men,St. Bonaventure Bonnies at Siena Saints,2026-12-10T00:00Z,"Wed, December 9th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401911266
+NCAA men,American University Eagles at George Washington Revolutionaries,2026-12-10T00:00Z,"Wed, December 9th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401911214
+NCAA men,Kent State Golden Flashes at Central Michigan Chippewas,2026-12-10T00:00Z,"Wed, December 9th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401911047
+NCAA men,Eastern Michigan Eagles at Toledo Rockets,2026-12-10T00:00Z,"Wed, December 9th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401911045
+NCAA men,Western Michigan Broncos at Massachusetts Minutemen,2026-12-10T00:00Z,"Wed, December 9th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401911044
+NCAA men,Purdue Fort Wayne Mastodons at Xavier Musketeers,2026-12-10T00:00Z,"Wed, December 9th at 7:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401909548
+NCAA men,Arkansas Baptist Buffaloes at Louisiana Tech Bulldogs,2026-12-10T00:30Z,"Wed, December 9th at 7:30 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401928470
+NCAA men,UT Martin Skyhawks at North Alabama Lions,2026-12-10T00:30Z,"Wed, December 9th at 7:30 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401926736
+NCAA men,UT Arlington Mavericks at Stephen F. Austin Lumberjacks,2026-12-10T00:30Z,"Wed, December 9th at 7:30 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401925090
+NCAA men,Campbell Fighting Camels at Davidson Wildcats,2026-12-10T00:30Z,"Wed, December 9th at 7:30 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401920745
+NCAA men,New Hampshire Wildcats at Marquette Golden Eagles,2026-12-10T00:30Z,"Wed, December 9th at 7:30 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401909530
+NCAA men,Jarvis Christian Bulldogs at Grambling Tigers,2026-12-10T01:00Z,"Wed, December 9th at 8:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401932955
+NCAA men,Arkansas-Pine Bluff Golden Lions at Murray State Racers,2026-12-10T01:00Z,"Wed, December 9th at 8:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401927384
+NCAA men,Southeast Missouri State Redhawks at Southern Illinois Salukis,2026-12-10T01:00Z,"Wed, December 9th at 8:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401920956
+NCAA men,Oakwood Ambassadors at Tennessee State Tigers,2026-12-10T01:00Z,"Wed, December 9th at 8:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401920767
+NCAA men,Hardin Simmons Cowboys at Abilene Christian Wildcats,2026-12-10T01:00Z,"Wed, December 9th at 8:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401917971
+NCAA men,Queens University Royals at Baylor Bears,2026-12-10T01:00Z,"Wed, December 9th at 8:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401909755
+NCAA men,Michigan State Spartans at Maryland Terrapins,2026-12-10T01:30Z,"Wed, December 9th at 8:30 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401921886
+NCAA men,Duquesne Dukes at Robert Morris Colonials,2026-12-10T01:30Z,"Wed, December 9th at 8:30 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401921688
+NCAA men,Western Oregon Wolves at Oregon Ducks,2026-12-10T02:00Z,"Wed, December 9th at 9:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401937682
+NCAA men,Incarnate Word Cardinals at Gonzaga Bulldogs,2026-12-10T02:00Z,"Wed, December 9th at 9:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401929188
+NCAA men,California Baptist Lancers at Utah Utes,2026-12-10T02:00Z,"Wed, December 9th at 9:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401920346
+NCAA men,Cal State Northridge Matadors at Fresno State Bulldogs,2026-12-10T02:00Z,"Wed, December 9th at 9:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401920300
+NCAA men,Northeastern Huskies at Boston College Eagles,2026-12-10T02:00Z,"Wed, December 9th at 9:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401909558
+NCAA men,Prairie View A&M Panthers at Pepperdine Waves,2026-12-10T02:30Z,"Wed, December 9th at 9:30 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401926120
+NCAA men,Utah State Aggies at BYU Cougars,2026-12-10T03:00Z,"Wed, December 9th at 10:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401921743
+NCAA men,Bethesda Flames at Sacramento State Hornets,2026-12-10T03:00Z,"Wed, December 9th at 10:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401920351
+NCAA men,New Mexico State Aggies at Saint Mary's Gaels,2026-12-10T03:00Z,"Wed, December 9th at 10:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401917564
+NCAA men,Loyola Marymount Lions at Nevada Wolf Pack,2026-12-10T03:00Z,"Wed, December 9th at 10:00 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401911461
+NCAA men,Hawaiʻi Hilo Vulcans at Hawai'i Rainbow Warriors,2026-12-10T04:59Z,"Wed, December 9th at 11:59 PM EST",,,,,,,,,,0,2026-12-08T08:41:42.693599+00:00,2026-12-08T08:41:49.020870+00:00,401929006
+NCAA men,Southern Virginia Knights at Western Carolina Catamounts,2026-12-07T16:00Z,Final,2,0:00 left,45,87,132,,,,,0,2026-12-08T08:41:42.587185+00:00,2026-12-08T08:41:49.020870+00:00,401926209
+NCAA men,Christendom Crusaders at VMI Keydets,2026-12-07T23:00Z,Final,2,0:00 left,41,90,131,,,,,0,2026-12-08T08:41:42.587185+00:00,2026-12-08T08:41:49.020870+00:00,401926204
+NCAA men,York (NY) Cardinals at Army Black Knights,2026-12-07T23:00Z,Final,2,0:00 left,36,88,124,,,,,0,2026-12-08T08:41:42.587185+00:00,2026-12-08T08:41:49.020870+00:00,401912235
+NBA,Miami Heat at Indiana Pacers,2026-12-08T00:00Z,Final,4,0.0 left,110,138,248,,,,,0,2026-12-08T08:41:42.562507+00:00,2026-12-08T08:41:49.020870+00:00,401937103
+NCAA men,Indiana Hoosiers at Iowa Hawkeyes,2026-12-08T00:00Z,Final,2,0:00 left,91,71,162,,,,,0,2026-12-08T08:41:42.587185+00:00,2026-12-08T08:41:49.020870+00:00,401921882
+NCAA men,Pennsylvania Quakers at Lafayette Leopards,2026-12-08T00:00Z,Final,2,0:00 left,82,75,157,,,,,0,2026-12-08T08:41:42.587185+00:00,2026-12-08T08:41:49.020870+00:00,401921188
+NCAA men,East Texas A&M Lions at Lamar Cardinals,2026-12-08T00:00Z,Final,2,0:00 left,74,90,164,,,,,0,2026-12-08T08:41:42.587185+00:00,2026-12-08T08:41:49.020870+00:00,401920986
+NCAA men,NJIT Highlanders at Seton Hall Pirates,2026-12-08T00:00Z,Final,2,0:00 left,33,70,103,,,,,0,2026-12-08T08:41:42.587185+00:00,2026-12-08T08:41:49.020870+00:00,401920871
+NCAA men,Houston Christian Huskies at SE Louisiana Lions,2026-12-08T00:00Z,Final,2,0:00 left,77,84,161,,,,,0,2026-12-08T08:41:42.587185+00:00,2026-12-08T08:41:49.020870+00:00,401920821
+NCAA men,North Carolina Central Eagles at VCU Rams,2026-12-08T00:00Z,Final,2,0:00 left,63,93,156,,,,,0,2026-12-08T08:41:42.587185+00:00,2026-12-08T08:41:49.020870+00:00,401920204
+NCAA men,Mercyhurst Lakers at Coppin State Eagles,2026-12-08T00:00Z,Final/3OT,5,0:00 left,89,87,176,,,,,0,2026-12-08T08:41:42.587185+00:00,2026-12-08T08:41:49.020870+00:00,401919832
+NCAA men,Warren Wilson Owls at Charleston Southern Buccaneers,2026-12-08T00:00Z,Final,2,0:00 left,76,112,188,,,,,0,2026-12-08T08:41:42.587185+00:00,2026-12-08T08:41:49.020870+00:00,401911384
+NCAA men,Fairleigh Dickinson Knights at Fordham Rams,2026-12-08T00:00Z,Final,2,0:00 left,88,89,177,,,,,0,2026-12-08T08:41:42.587185+00:00,2026-12-08T08:41:49.020870+00:00,401911205
+NCAA men,Alabama A&M Bulldogs at Mississippi State Bulldogs,2026-12-08T00:00Z,Final,2,0:00 left,57,89,146,,,,,0,2026-12-08T08:41:42.587185+00:00,2026-12-08T08:41:49.020870+00:00,401906796
+NBA,Charlotte Hornets at Toronto Raptors,2026-12-08T00:30Z,Final,4,0.0 left,111,117,228,,,,,0,2026-12-08T08:41:42.562507+00:00,2026-12-08T08:41:49.020870+00:00,401937104
+NCAA men,Welch Flames at Tennessee Tech Golden Eagles,2026-12-08T00:30Z,Final,2,0:00 left,65,120,185,,,,,0,2026-12-08T08:41:42.587185+00:00,2026-12-08T08:41:49.020870+00:00,401926220
+NCAA men,Texas A&M-Corpus Christi Islanders at LSU New Orleans Privateers,2026-12-08T00:30Z,Final,2,0:00 left,86,77,163,,,,,0,2026-12-08T08:41:42.587185+00:00,2026-12-08T08:41:49.020870+00:00,401925052
+NCAA men,Incarnate Word Cardinals at McNeese Cowboys,2026-12-08T00:30Z,Final,2,0:00 left,64,70,134,,,,,0,2026-12-08T08:41:42.587185+00:00,2026-12-08T08:41:49.020870+00:00,401924994
+NCAA men,Florida Gulf Coast Eagles at Loyola Marymount Lions,2026-12-08T00:30Z,Final,2,0:00 left,69,73,142,,,,,0,2026-12-08T08:41:42.587185+00:00,2026-12-08T08:41:49.020870+00:00,401917562
+NBA,Brooklyn Nets at Chicago Bulls,2026-12-08T01:00Z,Final,4,0.0 left,118,91,209,,,,,0,2026-12-08T08:41:42.562507+00:00,2026-12-08T08:41:49.020870+00:00,401937105
+NBA,Golden State Warriors at New Orleans Pelicans,2026-12-08T01:00Z,Final,4,0.0 left,120,119,239,,,,,0,2026-12-08T08:41:42.562507+00:00,2026-12-08T08:41:49.020870+00:00,401937106
+NCAA men,William & Mary Tribe at Ole Miss Rebels,2026-12-08T01:00Z,Final,2,0:00 left,72,93,165,,,,,0,2026-12-08T08:41:42.587185+00:00,2026-12-08T08:41:49.020870+00:00,401918458
+NCAA men,West Coast Baptist Eagles at Montana State Bobcats,2026-12-08T02:00Z,Final,2,0:00 left,49,121,170,,,,,0,2026-12-08T08:41:42.587185+00:00,2026-12-08T08:41:49.020870+00:00,401925882
+NCAA men,Alabama State Hornets at Oklahoma Sooners,2026-12-08T02:00Z,Final,2,0:00 left,45,86,131,,,,,0,2026-12-08T08:41:42.587185+00:00,2026-12-08T08:41:49.020870+00:00,401906810
