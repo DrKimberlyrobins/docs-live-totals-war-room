@@ -1,65 +1,144 @@
 League,Matchup,Tip (UTC),Status,Period,Clock,Away,Home,Total,Projected total,P10,P90,Runs,Kalshi matches,Score captured (UTC),Collector snapshot (UTC),Game ID
-NCAA men,Cleary University Cougars at Duquesne Dukes,2026-12-27T19:00Z,6:32 - 2nd Half,2,6:32 left,70,79,149,176.56,168,186,10000,0,2026-12-27T20:38:31.307552+00:00,2026-12-27T20:38:31.710928+00:00,401925784
-NCAA men,Missouri Baptist Spartans at Saint Louis Billikens,2026-12-27T20:00Z,5:48 - 1st Half,1,5:48 left,20,36,56,154.57,136,174,10000,0,2026-12-27T20:38:31.450518+00:00,2026-12-27T20:38:31.710928+00:00,401911260
-NCAA men,Our Lady of the Lake Saints at Sam Houston Bearkats,2026-12-27T20:30Z,16:36 - 1st Half,1,16:36 left,8,9,17,158.28,135,182,10000,0,2026-12-27T20:38:31.565618+00:00,2026-12-27T20:38:31.710928+00:00,401928799
-NBA,Oklahoma City Thunder at Houston Rockets,2026-12-27T20:30Z,"Sun, December 27th at 3:30 PM EST",,,,,,,,,,441,2026-12-27T20:38:16.776664+00:00,2026-12-27T20:38:31.710928+00:00,401910195
-NCAA men,McDaniel Green Terror at George Mason Patriots,2026-12-27T21:00Z,"Sun, December 27th at 4:00 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.742293+00:00,2026-12-27T20:38:31.710928+00:00,401920083
-NBA,Washington Wizards at Cleveland Cavaliers,2026-12-27T23:00Z,"Sun, December 27th at 6:00 PM EST",,,,,,,,,,441,2026-12-27T20:38:16.776664+00:00,2026-12-27T20:38:31.710928+00:00,401910196
-NBA,Charlotte Hornets at Miami Heat,2026-12-27T23:00Z,"Sun, December 27th at 6:00 PM EST",,,,,,,,,,441,2026-12-27T20:38:16.776664+00:00,2026-12-27T20:38:31.710928+00:00,401910197
-NBA,Brooklyn Nets at New York Knicks,2026-12-27T23:00Z,"Sun, December 27th at 6:00 PM EST",,,,,,,,,,441,2026-12-27T20:38:16.776664+00:00,2026-12-27T20:38:31.710928+00:00,401910198
-NBA,Milwaukee Bucks at Orlando Magic,2026-12-27T23:00Z,"Sun, December 27th at 6:00 PM EST",,,,,,,,,,441,2026-12-27T20:38:16.776664+00:00,2026-12-27T20:38:31.710928+00:00,401910199
-NBA,Utah Jazz at Sacramento Kings,2026-12-27T23:00Z,"Sun, December 27th at 6:00 PM EST",,,,,,,,,,441,2026-12-27T20:38:16.776664+00:00,2026-12-27T20:38:31.710928+00:00,401910200
-NBA,Portland Trail Blazers at Detroit Pistons,2026-12-28T00:00Z,"Sun, December 27th at 7:00 PM EST",,,,,,,,,,441,2026-12-27T20:38:16.776664+00:00,2026-12-27T20:38:31.710928+00:00,401910201
-NBA,Atlanta Hawks at San Antonio Spurs,2026-12-28T00:00Z,"Sun, December 27th at 7:00 PM EST",,,,,,,,,,441,2026-12-27T20:38:16.776664+00:00,2026-12-27T20:38:31.710928+00:00,401910202
-NBA,Indiana Pacers at Denver Nuggets,2026-12-28T01:00Z,"Sun, December 27th at 8:00 PM EST",,,,,,,,,,441,2026-12-27T20:38:16.776664+00:00,2026-12-27T20:38:31.710928+00:00,401910203
-NBA,Minnesota Timberwolves at Golden State Warriors,2026-12-28T01:30Z,"Sun, December 27th at 8:30 PM EST",,,,,,,,,,441,2026-12-27T20:38:16.776664+00:00,2026-12-27T20:38:31.710928+00:00,401910204
-NBA,Philadelphia 76ers at LA Clippers,2026-12-28T02:00Z,"Sun, December 27th at 9:00 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.776664+00:00,2026-12-27T20:38:31.710928+00:00,401910205
-NBA,Memphis Grizzlies at Los Angeles Lakers,2026-12-28T02:00Z,"Sun, December 27th at 9:00 PM EST",,,,,,,,,,441,2026-12-27T20:38:16.776664+00:00,2026-12-27T20:38:31.710928+00:00,401910206
-NCAA men,Cairn Highlanders at Drexel Dragons,2026-12-28T17:00Z,"Mon, December 28th at 12:00 PM EST",,,,,,,,,,13,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401926823
-NCAA men,Manhattanville Valiants at Fairleigh Dickinson Knights,2026-12-28T17:00Z,"Mon, December 28th at 12:00 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401919767
-NCAA men,St. Thomas (FL) Bobcats at Florida Atlantic Owls,2026-12-28T18:00Z,"Mon, December 28th at 1:00 PM EST",,,,,,,,,,13,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401923267
-NCAA men,Truett McConnell Bears at North Carolina Central Eagles,2026-12-28T19:00Z,"Mon, December 28th at 2:00 PM EST",,,,,,,,,,13,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401927356
-NCAA men,Virginia Lynchburg Dragons at South Carolina Upstate Spartans,2026-12-28T19:00Z,"Mon, December 28th at 2:00 PM EST",,,,,,,,,,13,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401922289
-NCAA men,Florida Tech Panthers at Florida Gulf Coast Eagles,2026-12-28T19:00Z,"Mon, December 28th at 2:00 PM EST",,,,,,,,,,13,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401922216
-NCAA men,Fort Lauderdale Eagles at Jacksonville Dolphins,2026-12-28T19:00Z,"Mon, December 28th at 2:00 PM EST",,,,,,,,,,13,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401920884
-NCAA men,Roberts Wesleyan Redhawks at St. Bonaventure Bonnies,2026-12-28T19:00Z,"Mon, December 28th at 2:00 PM EST",,,,,,,,,,13,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401911269
-NCAA men,College of Biblical Studies Ambassadors at Grambling Tigers,2026-12-28T20:00Z,"Mon, December 28th at 3:00 PM EST",,,,,,,,,,13,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401928393
-NCAA men,Southern New Orleans Knights at Southern Jaguars,2026-12-28T20:00Z,"Mon, December 28th at 3:00 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401928363
-NCAA men,Morris Hornets at Winthrop Eagles,2026-12-28T20:00Z,"Mon, December 28th at 3:00 PM EST",,,,,,,,,,13,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401925716
-NCAA men,Columbia (SC) Fighting Koalas at UNC Wilmington Seahawks,2026-12-28T22:00Z,"Mon, December 28th at 5:00 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401926866
-NCAA men,Lynchburg Hornets at Longwood Lancers,2026-12-28T22:00Z,"Mon, December 28th at 5:00 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401922053
-NCAA men,Evergreen State Geoducks at Portland Pilots,2026-12-28T22:00Z,"Mon, December 28th at 5:00 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401917590
-NCAA men,Charleston Southern Buccaneers at Old Dominion Monarchs,2026-12-28T22:00Z,"Mon, December 28th at 5:00 PM EST",,,,,,,,,,14,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401911388
-NCAA men,Johns Hopkins Blue Jays at Towson Tigers,2026-12-28T23:00Z,"Mon, December 28th at 6:00 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401926861
-NCAA men,Jackson State Tigers at Ole Miss Rebels,2026-12-29T00:00Z,"Mon, December 28th at 7:00 PM EST",,,,,,,,,,13,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401921041
-NCAA men,Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats,2026-12-29T00:00Z,"Mon, December 28th at 7:00 PM EST",,,,,,,,,,14,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401911400
-NCAA men,Mobile Rams at South Alabama Jaguars,2026-12-29T00:00Z,"Mon, December 28th at 7:00 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401930569
-NCAA men,Notre Dame (MD) Gators at James Madison Dukes,2026-12-29T00:00Z,"Mon, December 28th at 7:00 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401929454
-NCAA men,Columbia International Rams at Presbyterian Blue Hose,2026-12-29T00:00Z,"Mon, December 28th at 7:00 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401928350
-NCAA men,Pfeiffer Falcons at High Point Panthers,2026-12-29T00:00Z,"Mon, December 28th at 7:00 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401920421
-NBA,New Orleans Pelicans at Toronto Raptors,2026-12-29T00:30Z,"Mon, December 28th at 7:30 PM EST",,,,,,,,,,262,2026-12-27T20:38:16.686621+00:00,2026-12-27T20:38:31.710928+00:00,401910207
-NCAA men,Mississippi Valley State Delta Devils at Texas Tech Red Raiders,2026-12-29T00:30Z,"Mon, December 28th at 7:30 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401921138
-NCAA men,Bethel (TN) Wildcats at Western Kentucky Hilltoppers,2026-12-29T00:30Z,"Mon, December 28th at 7:30 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401928803
-NCAA men,Stetson Hatters at Central Arkansas Bears,2026-12-29T00:30Z,"Mon, December 28th at 7:30 PM EST",,,,,,,,,,13,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401917946
-NCAA men,Campbell Fighting Camels at Mississippi State Bulldogs,2026-12-29T00:30Z,"Mon, December 28th at 7:30 PM EST",,,,,,,,,,13,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401906799
-NBA,Cleveland Cavaliers at Boston Celtics,2026-12-29T01:00Z,"Mon, December 28th at 8:00 PM EST",,,,,,,,,,262,2026-12-27T20:38:16.686621+00:00,2026-12-27T20:38:31.710928+00:00,401910208
-NCAA men,Washington State Cougars at LSU Tigers,2026-12-29T01:00Z,"Mon, December 28th at 8:00 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401921814
-NCAA men,Benedictine Mesa Redhawks at Northern Arizona Lumberjacks,2026-12-29T01:00Z,"Mon, December 28th at 8:00 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401927870
-NCAA men,Brescia Bearcats at Southern Indiana Screaming Eagles,2026-12-29T01:00Z,"Mon, December 28th at 8:00 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401923398
-NCAA men,West Florida Argonauts at Tarleton State Texans,2026-12-29T01:00Z,"Mon, December 28th at 8:00 PM EST",,,,,,,,,,13,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401922258
-NCAA men,UT Southern Firehawks at Austin Peay Governors,2026-12-29T01:00Z,"Mon, December 28th at 8:00 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401917959
-NCAA men,UL Monroe Warhawks at Oklahoma Sooners,2026-12-29T01:00Z,"Mon, December 28th at 8:00 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401906814
-NBA,Golden State Warriors at Phoenix Suns,2026-12-29T02:00Z,"Mon, December 28th at 9:00 PM EST",,,,,,,,,,262,2026-12-27T20:38:16.686621+00:00,2026-12-27T20:38:31.710928+00:00,401910209
-NCAA men,Incarnate Word Cardinals at Arizona Wildcats,2026-12-29T02:00Z,"Mon, December 28th at 9:00 PM EST",,,,,,,,,,15,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401909749
-NCAA men,Northwest Indian RedHawks at Idaho State Bengals,2026-12-29T02:00Z,"Mon, December 28th at 9:00 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401922027
-NCAA men,Pacific Union Pioneers at UC Davis Aggies,2026-12-29T02:00Z,"Mon, December 28th at 9:00 PM EST",,,,,,,,,,0,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401911530
-NCAA men,Cornell Big Red at Washington Huskies,2026-12-29T03:00Z,"Mon, December 28th at 10:00 PM EST",,,,,,,,,,14,2026-12-27T20:38:16.731727+00:00,2026-12-27T20:38:31.710928+00:00,401924726
-NBA,Minnesota Timberwolves at Denver Nuggets,2026-12-29T03:30Z,"Mon, December 28th at 10:30 PM EST",,,,,,,,,,262,2026-12-27T20:38:16.686621+00:00,2026-12-27T20:38:31.710928+00:00,401910210
-NBA,Portland Trail Blazers at Washington Wizards,2026-12-26T18:00Z,Final,4,12:00 left,113,123,236,,,,,0,2026-12-27T20:38:16.674734+00:00,2026-12-27T20:38:31.710928+00:00,401910187
-NBA,Charlotte Hornets at Atlanta Hawks,2026-12-26T20:30Z,Final,4,12:00 left,111,107,218,,,,,0,2026-12-27T20:38:16.674734+00:00,2026-12-27T20:38:31.710928+00:00,401910188
-NBA,Indiana Pacers at Utah Jazz,2026-12-26T22:00Z,Final,4,12:00 left,118,114,232,,,,,0,2026-12-27T20:38:16.674734+00:00,2026-12-27T20:38:31.710928+00:00,401910189
-NBA,New Orleans Pelicans at Brooklyn Nets,2026-12-26T23:00Z,Final,4,12:00 left,110,113,223,,,,,0,2026-12-27T20:38:16.674734+00:00,2026-12-27T20:38:31.710928+00:00,401910190
-NBA,Toronto Raptors at Orlando Magic,2026-12-27T00:00Z,Final,4,12:00 left,84,94,178,,,,,0,2026-12-27T20:38:16.674734+00:00,2026-12-27T20:38:31.710928+00:00,401910191
-NBA,Detroit Pistons at Chicago Bulls,2026-12-27T01:00Z,Final,4,12:00 left,115,106,221,,,,,0,2026-12-27T20:38:16.674734+00:00,2026-12-27T20:38:31.710928+00:00,401910192
-NBA,Phoenix Suns at Dallas Mavericks,2026-12-27T01:00Z,Final,4,12:00 left,109,117,226,,,,,0,2026-12-27T20:38:16.674734+00:00,2026-12-27T20:38:31.710928+00:00,401910193
-NBA,Memphis Grizzlies at LA Clippers,2026-12-27T03:30Z,Final,4,12:00 left,122,100,222,,,,,0,2026-12-27T20:38:16.674734+00:00,2026-12-27T20:38:31.710928+00:00,401910194
+NCAA men,Cairn Highlanders at Drexel Dragons,2026-12-28T17:00Z,"Mon, December 28th at 12:00 PM EST",,,,,,,,,,13,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401926823
+NCAA men,Manhattanville Valiants at Fairleigh Dickinson Knights,2026-12-28T17:00Z,"Mon, December 28th at 12:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401919767
+NCAA men,St. Thomas (FL) Bobcats at Florida Atlantic Owls,2026-12-28T18:00Z,"Mon, December 28th at 1:00 PM EST",,,,,,,,,,13,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401923267
+NCAA men,Truett McConnell Bears at North Carolina Central Eagles,2026-12-28T19:00Z,"Mon, December 28th at 2:00 PM EST",,,,,,,,,,13,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401927356
+NCAA men,Virginia Lynchburg Dragons at South Carolina Upstate Spartans,2026-12-28T19:00Z,"Mon, December 28th at 2:00 PM EST",,,,,,,,,,13,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401922289
+NCAA men,Florida Tech Panthers at Florida Gulf Coast Eagles,2026-12-28T19:00Z,"Mon, December 28th at 2:00 PM EST",,,,,,,,,,13,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401922216
+NCAA men,Fort Lauderdale Eagles at Jacksonville Dolphins,2026-12-28T19:00Z,"Mon, December 28th at 2:00 PM EST",,,,,,,,,,13,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401920884
+NCAA men,Roberts Wesleyan Redhawks at St. Bonaventure Bonnies,2026-12-28T19:00Z,"Mon, December 28th at 2:00 PM EST",,,,,,,,,,13,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401911269
+NCAA men,College of Biblical Studies Ambassadors at Grambling Tigers,2026-12-28T20:00Z,"Mon, December 28th at 3:00 PM EST",,,,,,,,,,13,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401928393
+NCAA men,Southern New Orleans Knights at Southern Jaguars,2026-12-28T20:00Z,"Mon, December 28th at 3:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401928363
+NCAA men,Morris Hornets at Winthrop Eagles,2026-12-28T20:00Z,"Mon, December 28th at 3:00 PM EST",,,,,,,,,,13,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401925716
+NCAA men,Columbia (SC) Fighting Koalas at UNC Wilmington Seahawks,2026-12-28T22:00Z,"Mon, December 28th at 5:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401926866
+NCAA men,Lynchburg Hornets at Longwood Lancers,2026-12-28T22:00Z,"Mon, December 28th at 5:00 PM EST",,,,,,,,,,13,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401922053
+NCAA men,Evergreen State Geoducks at Portland Pilots,2026-12-28T22:00Z,"Mon, December 28th at 5:00 PM EST",,,,,,,,,,13,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401917590
+NCAA men,Charleston Southern Buccaneers at Old Dominion Monarchs,2026-12-28T22:00Z,"Mon, December 28th at 5:00 PM EST",,,,,,,,,,14,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401911388
+NCAA men,Johns Hopkins Blue Jays at Towson Tigers,2026-12-28T23:00Z,"Mon, December 28th at 6:00 PM EST",,,,,,,,,,13,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401926861
+NCAA men,Jackson State Tigers at Ole Miss Rebels,2026-12-29T00:00Z,"Mon, December 28th at 7:00 PM EST",,,,,,,,,,14,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401921041
+NCAA men,Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats,2026-12-29T00:00Z,"Mon, December 28th at 7:00 PM EST",,,,,,,,,,15,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401911400
+NCAA men,Mobile Rams at South Alabama Jaguars,2026-12-29T00:00Z,"Mon, December 28th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401930569
+NCAA men,Notre Dame (MD) Gators at James Madison Dukes,2026-12-29T00:00Z,"Mon, December 28th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401929454
+NCAA men,Columbia International Rams at Presbyterian Blue Hose,2026-12-29T00:00Z,"Mon, December 28th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401928350
+NCAA men,Pfeiffer Falcons at High Point Panthers,2026-12-29T00:00Z,"Mon, December 28th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401920421
+NBA,New Orleans Pelicans at Toronto Raptors,2026-12-29T00:30Z,"Mon, December 28th at 7:30 PM EST",,,,,,,,,,441,2026-12-28T07:05:54.201730+00:00,2026-12-28T07:06:09.447954+00:00,401910207
+NCAA men,Mississippi Valley State Delta Devils at Texas Tech Red Raiders,2026-12-29T00:30Z,"Mon, December 28th at 7:30 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401921138
+NCAA men,Bethel (TN) Wildcats at Western Kentucky Hilltoppers,2026-12-29T00:30Z,"Mon, December 28th at 7:30 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401928803
+NCAA men,Stetson Hatters at Central Arkansas Bears,2026-12-29T00:30Z,"Mon, December 28th at 7:30 PM EST",,,,,,,,,,13,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401917946
+NCAA men,Campbell Fighting Camels at Mississippi State Bulldogs,2026-12-29T00:30Z,"Mon, December 28th at 7:30 PM EST",,,,,,,,,,14,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401906799
+NBA,Cleveland Cavaliers at Boston Celtics,2026-12-29T01:00Z,"Mon, December 28th at 8:00 PM EST",,,,,,,,,,441,2026-12-28T07:05:54.201730+00:00,2026-12-28T07:06:09.447954+00:00,401910208
+NCAA men,Washington State Cougars at LSU Tigers,2026-12-29T01:00Z,"Mon, December 28th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401921814
+NCAA men,Benedictine Mesa Redhawks at Northern Arizona Lumberjacks,2026-12-29T01:00Z,"Mon, December 28th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401927870
+NCAA men,Brescia Bearcats at Southern Indiana Screaming Eagles,2026-12-29T01:00Z,"Mon, December 28th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401923398
+NCAA men,West Florida Argonauts at Tarleton State Texans,2026-12-29T01:00Z,"Mon, December 28th at 8:00 PM EST",,,,,,,,,,14,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401922258
+NCAA men,UT Southern Firehawks at Austin Peay Governors,2026-12-29T01:00Z,"Mon, December 28th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401917959
+NCAA men,UL Monroe Warhawks at Oklahoma Sooners,2026-12-29T01:00Z,"Mon, December 28th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401906814
+NBA,Golden State Warriors at Phoenix Suns,2026-12-29T02:00Z,"Mon, December 28th at 9:00 PM EST",,,,,,,,,,441,2026-12-28T07:05:54.201730+00:00,2026-12-28T07:06:09.447954+00:00,401910209
+NCAA men,Incarnate Word Cardinals at Arizona Wildcats,2026-12-29T02:00Z,"Mon, December 28th at 9:00 PM EST",,,,,,,,,,16,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401909749
+NCAA men,Northwest Indian RedHawks at Idaho State Bengals,2026-12-29T02:00Z,"Mon, December 28th at 9:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401922027
+NCAA men,Pacific Union Pioneers at UC Davis Aggies,2026-12-29T02:00Z,"Mon, December 28th at 9:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401911530
+NCAA men,Cornell Big Red at Washington Huskies,2026-12-29T03:00Z,"Mon, December 28th at 10:00 PM EST",,,,,,,,,,14,2026-12-28T07:05:54.312017+00:00,2026-12-28T07:06:09.447954+00:00,401924726
+NBA,Minnesota Timberwolves at Denver Nuggets,2026-12-29T03:30Z,"Mon, December 28th at 10:30 PM EST",,,,,,,,,,441,2026-12-28T07:05:54.201730+00:00,2026-12-28T07:06:09.447954+00:00,401910210
+NCAA men,Virginia Cavaliers at Clemson Tigers,2026-12-29T17:00Z,"Tue, December 29th at 12:00 PM EST",,,,,,,,,,20,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401918095
+NCAA men,Texas A&M-Corpus Christi Islanders at Houston Cougars,2026-12-29T19:00Z,"Tue, December 29th at 2:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401925102
+NCAA men,Emerson Lions at UMass Lowell River Hawks,2026-12-29T19:00Z,"Tue, December 29th at 2:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401923451
+NCAA men,Spartanburg Methodist Pioneers at UNC Asheville Bulldogs,2026-12-29T19:00Z,"Tue, December 29th at 2:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401922295
+NCAA men,Georgian Court Lions at Delaware Blue Hens,2026-12-29T19:00Z,"Tue, December 29th at 2:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401920911
+NCAA men,Saint Elizabeth Eagles at NJIT Highlanders,2026-12-29T19:00Z,"Tue, December 29th at 2:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401920875
+NCAA men,Harvard Crimson at Bryant Bulldogs,2026-12-29T19:00Z,"Tue, December 29th at 2:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401920361
+NCAA men,Stonehill Skyhawks at Dartmouth Big Green,2026-12-29T19:00Z,"Tue, December 29th at 2:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401919855
+NCAA men,Houston Christian Huskies at Oklahoma State Cowboys,2026-12-29T19:00Z,"Tue, December 29th at 2:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401919046
+NCAA men,Bryant & Stratton (OH) Bobcats at Ohio Bobcats,2026-12-29T20:00Z,"Tue, December 29th at 3:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401928847
+NCAA men,Michigan Dearborn Wolves at Central Michigan Chippewas,2026-12-29T20:30Z,"Tue, December 29th at 3:30 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401911068
+NCAA men,Texas A&M-San Antonio Jaguars at Texas Southern Tigers,2026-12-29T22:00Z,"Tue, December 29th at 5:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401929416
+NCAA men,Bethune-Cookman Wildcats at Cincinnati Bearcats,2026-12-29T22:00Z,"Tue, December 29th at 5:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401921752
+NCAA men,Long Island University Sharks at Florida Gators,2026-12-29T23:00Z,"Tue, December 29th at 6:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401906778
+NCAA men,Delaware State Hornets at Rutgers Scarlet Knights,2026-12-29T23:00Z,"Tue, December 29th at 6:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401926137
+NCAA men,South Carolina State Bulldogs at South Carolina Gamecocks,2026-12-29T23:00Z,"Tue, December 29th at 6:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401921824
+NCAA men,Coppin State Eagles at UMBC Retrievers,2026-12-29T23:00Z,"Tue, December 29th at 6:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401921092
+NCAA men,Syracuse Orange at Florida State Seminoles,2026-12-29T23:00Z,"Tue, December 29th at 6:00 PM EST",,,,,,,,,,20,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401918093
+NCAA men,Maine Black Bears at Brown Bears,2026-12-29T23:00Z,"Tue, December 29th at 6:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401911318
+NCAA men,Marywood Pacers at Binghamton Bearcats,2026-12-29T23:00Z,"Tue, December 29th at 6:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401911285
+NCAA men,Aquinas Saints at Bowling Green Falcons,2026-12-29T23:00Z,"Tue, December 29th at 6:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401911065
+NCAA men,College of Biblical Studies Ambassadors at Nicholls Colonels,2026-12-29T23:30Z,"Tue, December 29th at 6:30 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401925070
+NCAA men,Columbia Lions at UAlbany Great Danes,2026-12-29T23:30Z,"Tue, December 29th at 6:30 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401923321
+NCAA men,Radford Highlanders at Maryland Terrapins,2026-12-29T23:30Z,"Tue, December 29th at 6:30 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401916302
+NBA,Chicago Bulls at Atlanta Hawks,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,262,2026-12-28T07:05:55.138370+00:00,2026-12-28T07:06:09.447954+00:00,401910211
+NBA,Orlando Magic at Charlotte Hornets,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,262,2026-12-28T07:05:55.138370+00:00,2026-12-28T07:06:09.447954+00:00,401910212
+NBA,LA Clippers at Indiana Pacers,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:55.138370+00:00,2026-12-28T07:06:09.447954+00:00,401910213
+NCAA men,Seattle U Redhawks at Illinois Fighting Illini,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401913534
+NCAA men,Norfolk State Spartans at Tennessee Volunteers,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401906859
+NCAA men,Union Commonwealth (KY) Bulldogs at Miami (OH) RedHawks,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401928844
+NCAA men,Fairleigh Dickinson Knights at Villanova Wildcats,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401928839
+NCAA men,Molloy Lions at Hofstra Pride,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401926831
+NCAA men,Elms Blazers at Central Connecticut Blue Devils,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401925753
+NCAA men,Westminster (UT) Griffins at UNLV Rebels,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401924916
+NCAA men,Quinnipiac Bobcats at Rider Broncs,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401924864
+NCAA men,Siena Saints at Fairfield Stags,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401924767
+NCAA men,Northern Iowa Panthers at Belmont Bruins,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401922524
+NCAA men,Drake Bulldogs at Indiana State Sycamores,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401922521
+NCAA men,Iona Gaels at Merrimack Warriors,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401921196
+NCAA men,Marist Red Foxes at Mount St. Mary's Mountaineers,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401920929
+NCAA men,Western New England Golden Bears at Vermont Catamounts,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401920700
+NCAA men,SUNY ESF Mighty Oaks at Le Moyne Dolphins,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401919792
+NCAA men,Akron Zips at Massachusetts Minutemen,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401911067
+NCAA men,East West Phantoms at Ball State Cardinals,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401911066
+NCAA men,Mississippi Valley State Delta Devils at Baylor Bears,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401909758
+NCAA men,North Florida Ospreys at Georgia Bulldogs,2026-12-30T00:00Z,"Tue, December 29th at 7:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401906790
+NCAA men,Northwestern State Demons at Stephen F. Austin Lumberjacks,2026-12-30T00:30Z,"Tue, December 29th at 7:30 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401925082
+NCAA men,Lincoln (CA) Oaklanders at San José State Spartans,2026-12-30T00:30Z,"Tue, December 29th at 7:30 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401911479
+NBA,Miami Heat at Dallas Mavericks,2026-12-30T01:00Z,"Tue, December 29th at 8:00 PM EST",,,,,,,,,,262,2026-12-28T07:05:55.138370+00:00,2026-12-28T07:06:09.447954+00:00,401910214
+NBA,San Antonio Spurs at Memphis Grizzlies,2026-12-30T01:00Z,"Tue, December 29th at 8:00 PM EST",,,,,,,,,,262,2026-12-28T07:05:55.138370+00:00,2026-12-28T07:06:09.447954+00:00,401910215
+NBA,Milwaukee Bucks at Oklahoma City Thunder,2026-12-30T01:00Z,"Tue, December 29th at 8:00 PM EST",,,,,,,,,,262,2026-12-28T07:05:55.138370+00:00,2026-12-28T07:06:09.447954+00:00,401910216
+NCAA men,East Texas A&M Lions at Texas Longhorns,2026-12-30T01:00Z,"Tue, December 29th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401906875
+NCAA men,Pennsylvania Quakers at Michigan State Spartans,2026-12-30T01:00Z,"Tue, December 29th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401921190
+NCAA men,Alcorn State Braves at Vanderbilt Commodores,2026-12-30T01:00Z,"Tue, December 29th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401921830
+NCAA men,LSU New Orleans Privateers at Kansas Jayhawks,2026-12-30T01:00Z,"Tue, December 29th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401909795
+NCAA men,NC State Wolfpack at Miami Hurricanes,2026-12-30T01:00Z,"Tue, December 29th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401918094
+NCAA men,Prairie View A&M Panthers at Texas A&M Aggies,2026-12-30T01:00Z,"Tue, December 29th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401920815
+NCAA men,UT Rio Grande Valley Vaqueros at Arkansas Razorbacks,2026-12-30T01:00Z,"Tue, December 29th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401925111
+NCAA men,UIC Flames at Murray State Racers,2026-12-30T01:00Z,"Tue, December 29th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401922523
+NCAA men,Illinois State Redbirds at Evansville Purple Aces,2026-12-30T01:00Z,"Tue, December 29th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401922522
+NCAA men,Chicago State Cougars at Northwestern Wildcats,2026-12-30T01:00Z,"Tue, December 29th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401919743
+NCAA men,Oral Roberts Golden Eagles at TCU Horned Frogs,2026-12-30T01:00Z,"Tue, December 29th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401919055
+NCAA men,Dominican (CA) Penguins at Santa Clara Broncos,2026-12-30T01:00Z,"Tue, December 29th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401917593
+NCAA men,UTSA Roadrunners at Minnesota Golden Gophers,2026-12-30T01:00Z,"Tue, December 29th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401916312
+NCAA men,Justice Lions at Grand Canyon Lopes,2026-12-30T01:00Z,"Tue, December 29th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401911355
+NCAA men,Omaha Mavericks at Kansas State Wildcats,2026-12-30T01:00Z,"Tue, December 29th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401909806
+NCAA men,New Hampshire Wildcats at Iowa State Cyclones,2026-12-30T01:00Z,"Tue, December 29th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401909782
+NCAA men,Denver Pioneers at Colorado Buffaloes,2026-12-30T01:00Z,"Tue, December 29th at 8:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401909770
+NCAA men,Morgan State Bears at Auburn Tigers,2026-12-30T01:30Z,"Tue, December 29th at 8:30 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401920805
+NCAA men,South Dakota Coyotes at Iowa Hawkeyes,2026-12-30T01:30Z,"Tue, December 29th at 8:30 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401920731
+NCAA men,Pacific Tigers at Utah State Aggies,2026-12-30T02:00Z,"Tue, December 29th at 9:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401917592
+NCAA men,Northern New Mexico Eagles at New Mexico Lobos,2026-12-30T02:00Z,"Tue, December 29th at 9:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401944365
+NCAA men,New Mexico Highlands Cowboys at UTEP Miners,2026-12-30T02:00Z,"Tue, December 29th at 9:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401929618
+NCAA men,Fresno State Bulldogs at UC Irvine Anteaters,2026-12-30T02:00Z,"Tue, December 29th at 9:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401929183
+NCAA men,Lamar Cardinals at Boise State Broncos,2026-12-30T02:00Z,"Tue, December 29th at 9:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401925019
+NCAA men,Valparaiso Beacons at Bradley Braves,2026-12-30T02:00Z,"Tue, December 29th at 9:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401922525
+NCAA men,Southern Illinois Salukis at Arizona State Sun Devils,2026-12-30T02:00Z,"Tue, December 29th at 9:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401920958
+NBA,Brooklyn Nets at Portland Trail Blazers,2026-12-30T03:00Z,"Tue, December 29th at 10:00 PM EST",,,,,,,,,,262,2026-12-28T07:05:55.138370+00:00,2026-12-28T07:06:09.447954+00:00,401910217
+NBA,Philadelphia 76ers at Sacramento Kings,2026-12-30T03:00Z,"Tue, December 29th at 10:00 PM EST",,,,,,,,,,262,2026-12-28T07:05:55.138370+00:00,2026-12-28T07:06:09.447954+00:00,401910218
+NCAA men,San Diego State Aztecs at UCLA Bruins,2026-12-30T03:00Z,"Tue, December 29th at 10:00 PM EST",,,,,,,,,,20,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401926140
+NCAA men,Yale Bulldogs at San Francisco Dons,2026-12-30T03:00Z,"Tue, December 29th at 10:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401921070
+NCAA men,Pepperdine Waves at Loyola Marymount Lions,2026-12-30T03:00Z,"Tue, December 29th at 10:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401917594
+NCAA men,Princeton Tigers at Saint Mary's Gaels,2026-12-30T03:00Z,"Tue, December 29th at 10:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401917591
+NCAA men,South Dakota State Jackrabbits at Nevada Wolf Pack,2026-12-30T03:00Z,"Tue, December 29th at 10:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401911464
+NCAA men,Air Force Falcons at Utah Utes,2026-12-30T03:00Z,"Tue, December 29th at 10:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401911344
+NCAA men,Samford Bulldogs at Alabama Crimson Tide,2026-12-30T03:00Z,"Tue, December 29th at 10:00 PM EST",,,,,,,,,,0,2026-12-28T07:05:54.337332+00:00,2026-12-28T07:06:09.447954+00:00,401906768
+NBA,Houston Rockets at Los Angeles Lakers,2026-12-30T03:30Z,"Tue, December 29th at 10:30 PM EST",,,,,,,,,,262,2026-12-28T07:05:55.138370+00:00,2026-12-28T07:06:09.447954+00:00,401910219
+NCAA men,Cleary University Cougars at Duquesne Dukes,2026-12-27T19:00Z,Final,2,0:00 left,77,100,177,,,,,0,2026-12-28T07:05:54.216125+00:00,2026-12-28T07:06:09.447954+00:00,401925784
+NCAA men,Missouri Baptist Spartans at Saint Louis Billikens,2026-12-27T20:00Z,Final,2,0:00 left,62,104,166,,,,,0,2026-12-28T07:05:54.216125+00:00,2026-12-28T07:06:09.447954+00:00,401911260
+NBA,Oklahoma City Thunder at Houston Rockets,2026-12-27T20:30Z,Final,4,0.0 left,119,102,221,,,,,0,2026-12-28T07:05:54.221741+00:00,2026-12-28T07:06:09.447954+00:00,401910195
+NCAA men,Our Lady of the Lake Saints at Sam Houston Bearkats,2026-12-27T20:30Z,Final,2,0:00 left,70,94,164,,,,,0,2026-12-28T07:05:54.216125+00:00,2026-12-28T07:06:09.447954+00:00,401928799
+NCAA men,McDaniel Green Terror at George Mason Patriots,2026-12-27T21:00Z,Final,2,0:00 left,33,93,126,,,,,0,2026-12-28T07:05:54.216125+00:00,2026-12-28T07:06:09.447954+00:00,401920083
+NBA,Washington Wizards at Cleveland Cavaliers,2026-12-27T23:00Z,Final,4,0.0 left,104,123,227,,,,,0,2026-12-28T07:05:54.221741+00:00,2026-12-28T07:06:09.447954+00:00,401910196
+NBA,Charlotte Hornets at Miami Heat,2026-12-27T23:00Z,Final,4,12:00 left,129,123,252,,,,,0,2026-12-28T07:05:54.221741+00:00,2026-12-28T07:06:09.447954+00:00,401910197
+NBA,Brooklyn Nets at New York Knicks,2026-12-27T23:00Z,Final,4,12:00 left,106,115,221,,,,,0,2026-12-28T07:05:54.221741+00:00,2026-12-28T07:06:09.447954+00:00,401910198
+NBA,Milwaukee Bucks at Orlando Magic,2026-12-27T23:00Z,Final,4,12:00 left,92,113,205,,,,,0,2026-12-28T07:05:54.221741+00:00,2026-12-28T07:06:09.447954+00:00,401910199
+NBA,Utah Jazz at Sacramento Kings,2026-12-27T23:00Z,Final,4,0.0 left,122,117,239,,,,,0,2026-12-28T07:05:54.221741+00:00,2026-12-28T07:06:09.447954+00:00,401910200
+NBA,Portland Trail Blazers at Detroit Pistons,2026-12-28T00:00Z,Final,4,0.0 left,97,104,201,,,,,0,2026-12-28T07:05:54.221741+00:00,2026-12-28T07:06:09.447954+00:00,401910201
+NBA,Atlanta Hawks at San Antonio Spurs,2026-12-28T00:00Z,Final,4,0.0 left,96,132,228,,,,,0,2026-12-28T07:05:54.221741+00:00,2026-12-28T07:06:09.447954+00:00,401910202
+NBA,Indiana Pacers at Denver Nuggets,2026-12-28T01:00Z,Final,4,12:00 left,102,125,227,,,,,0,2026-12-28T07:05:54.221741+00:00,2026-12-28T07:06:09.447954+00:00,401910203
+NBA,Minnesota Timberwolves at Golden State Warriors,2026-12-28T01:30Z,Final,4,0.0 left,104,105,209,,,,,0,2026-12-28T07:05:54.221741+00:00,2026-12-28T07:06:09.447954+00:00,401910204
+NBA,Philadelphia 76ers at LA Clippers,2026-12-28T02:00Z,Final,4,12:00 left,119,117,236,,,,,0,2026-12-28T07:05:54.221741+00:00,2026-12-28T07:06:09.447954+00:00,401910205
+NBA,Memphis Grizzlies at Los Angeles Lakers,2026-12-28T02:00Z,Final,4,12:00 left,98,110,208,,,,,0,2026-12-28T07:05:54.221741+00:00,2026-12-28T07:06:09.447954+00:00,401910206
